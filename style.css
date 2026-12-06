@@ -1,0 +1,4 @@
+body { font-family: system-ui, sans-serif; margin: 0; color: #1d2b24; }
+.hero { padding: 120px 40px; background: #2f6b4f; color: #fff; width: 1200px; }
+.cta { background: #f2b544; color: #1d2b24; padding: 12px 24px; border-radius: 6px; text-decoration: none; }
+.features { display: flex; gap: 40px; padding: 60px 40px; }
